@@ -1,0 +1,37 @@
+[
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/main.cpp -o build/main.o",
+    "file": "src/main.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/Node.cpp -o build/Node.o",
+    "file": "src/Node.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/InputOutput.cpp -o build/InputOutput.o",
+    "file": "src/InputOutput.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/GenerateWordsFromInputFile.cpp -o build/GenerateWordsFromInputFile.o",
+    "file": "src/GenerateWordsFromInputFile.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/DisplayTree.cpp -o build/DisplayTree.o",
+    "file": "src/DisplayTree.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/TheTree.cpp -o build/TheTree.o",
+    "file": "src/TheTree.cpp"
+  },
+  {
+    "directory": "/Users/devulthakkar/Data Structure II/Team5.BinaryTree/Final/Team5.BinaryTree",
+    "command": "g++ -std=c++17 -Iinclude -c src/BinaryTreeProgram.cpp -o build/BinaryTreeProgram.o",
+    "file": "src/BinaryTreeProgram.cpp"
+  }
+]
